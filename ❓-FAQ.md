@@ -1,5 +1,27 @@
 Собрал типовые вопросы и ответы, чтобы ты не копался в issues по каждому чиху.
 
+### Ошибка: Ваш AuthorizationKey не выглядит как Base64 строка
+
+Скорее всего, ты скопировал его некорректно из личного кабинета Studio. Давай по порядку:
+
+1. Зайди в консоль проекта
+
+<img width="727" height="162" alt="изображение" src="https://github.com/user-attachments/assets/d5ffc34f-7021-426d-9807-e320bb444bbd" />
+
+2. Перейди в "Настроить API"
+
+<img width="286" height="110" alt="изображение" src="https://github.com/user-attachments/assets/adaa24d1-4c4a-4e42-88f2-b8028dcc4b3c" />
+
+3. Найди на странице "Ключ авторизации"
+
+<img width="1384" height="238" alt="изображение" src="https://github.com/user-attachments/assets/8007da86-92ee-4bbc-a88a-cf9ce166eb9f" />
+
+4. Нажми "Получить новый ключ"
+
+<img width="342" height="99" alt="изображение" src="https://github.com/user-attachments/assets/8f5d948c-468f-4b6f-bce3-e03b33e19382" />
+
+5. Скопируй его и вставь без лишних символов "Как есть" в окно GigaChat Credential в n8n
+
 ### Как работать с RAG? У меня не работает (1, 2, 3)
 
 Сперва проверь, что не нарушил [эти правила](https://github.com/tomyumm-ge/n8n-gigachat/issues/14#issuecomment-3146635953). И если после фикса проблемы всё ещё остались - напиши Issue.
