@@ -14,7 +14,7 @@
 
 3. Найди на странице "Ключ авторизации"
 
-<img width="1384" height="238" alt="изображение" src="https://github.com/user-attachments/assets/8007da86-92ee-4bbc-a88a-cf9ce166eb9f" />
+<img width="659" height="223" alt="изображение" src="https://github.com/user-attachments/assets/8005b132-a75b-4349-abd0-44a3e77cdf22" />
 
 4. Нажми "Получить новый ключ"
 
